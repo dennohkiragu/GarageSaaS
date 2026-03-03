@@ -1,0 +1,15 @@
+/Users/deniskiragu/Developer/Work/GarageSaaS/GarageSaaS.Application/bin/Debug/net10.0/GarageSaaS.Application.deps.json
+/Users/deniskiragu/Developer/Work/GarageSaaS/GarageSaaS.Application/bin/Debug/net10.0/GarageSaaS.Application.dll
+/Users/deniskiragu/Developer/Work/GarageSaaS/GarageSaaS.Application/bin/Debug/net10.0/GarageSaaS.Application.pdb
+/Users/deniskiragu/Developer/Work/GarageSaaS/GarageSaaS.Application/bin/Debug/net10.0/GarageSaaS.Domain.dll
+/Users/deniskiragu/Developer/Work/GarageSaaS/GarageSaaS.Application/bin/Debug/net10.0/GarageSaaS.Domain.pdb
+/Users/deniskiragu/Developer/Work/GarageSaaS/GarageSaaS.Application/obj/Debug/net10.0/GarageSaaS.Application.csproj.AssemblyReference.cache
+/Users/deniskiragu/Developer/Work/GarageSaaS/GarageSaaS.Application/obj/Debug/net10.0/GarageSaaS.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/deniskiragu/Developer/Work/GarageSaaS/GarageSaaS.Application/obj/Debug/net10.0/GarageSaaS.Application.AssemblyInfoInputs.cache
+/Users/deniskiragu/Developer/Work/GarageSaaS/GarageSaaS.Application/obj/Debug/net10.0/GarageSaaS.Application.AssemblyInfo.cs
+/Users/deniskiragu/Developer/Work/GarageSaaS/GarageSaaS.Application/obj/Debug/net10.0/GarageSaaS.Application.csproj.CoreCompileInputs.cache
+/Users/deniskiragu/Developer/Work/GarageSaaS/GarageSaaS.Application/obj/Debug/net10.0/GarageSa.1716E35B.Up2Date
+/Users/deniskiragu/Developer/Work/GarageSaaS/GarageSaaS.Application/obj/Debug/net10.0/GarageSaaS.Application.dll
+/Users/deniskiragu/Developer/Work/GarageSaaS/GarageSaaS.Application/obj/Debug/net10.0/refint/GarageSaaS.Application.dll
+/Users/deniskiragu/Developer/Work/GarageSaaS/GarageSaaS.Application/obj/Debug/net10.0/GarageSaaS.Application.pdb
+/Users/deniskiragu/Developer/Work/GarageSaaS/GarageSaaS.Application/obj/Debug/net10.0/ref/GarageSaaS.Application.dll

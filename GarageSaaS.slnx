@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="GarageSaaS.API/GarageSaaS.API.csproj" />
+  <Project Path="GarageSaaS.Application/GarageSaaS.Application.csproj" />
+  <Project Path="GarageSaaS.Domain/GarageSaaS.Domain.csproj" />
+  <Project Path="GarageSaaS.Infrastructure/GarageSaaS.Infrastructure.csproj" />
+</Solution>
