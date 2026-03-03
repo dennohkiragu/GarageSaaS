@@ -9,3 +9,4 @@
 /Users/deniskiragu/Developer/Work/GarageSaaS/GarageSaaS.Domain/obj/Debug/net10.0/refint/GarageSaaS.Domain.dll
 /Users/deniskiragu/Developer/Work/GarageSaaS/GarageSaaS.Domain/obj/Debug/net10.0/GarageSaaS.Domain.pdb
 /Users/deniskiragu/Developer/Work/GarageSaaS/GarageSaaS.Domain/obj/Debug/net10.0/ref/GarageSaaS.Domain.dll
+/Users/deniskiragu/Developer/Work/GarageSaaS/GarageSaaS.Domain/obj/Debug/net10.0/GarageSaaS.Domain.sourcelink.json

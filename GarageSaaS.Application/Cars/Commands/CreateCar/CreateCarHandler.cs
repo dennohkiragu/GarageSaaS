@@ -19,7 +19,11 @@ namespace GarageSaaS.Application.Cars.Commands.CreateCar
         {
             var garageId = _tenantProvider.GetTenantGuid();
 
-            var car = new Car(request.LicensePlate, request.Model, request.CustomerId, garageId);
+            var car = new Car(
+                request.LicensePlate,
+                request.Model,
+                request.CustomerId,
+                garageId);
 
             _context.Cars.Add(car);
             await _context.SaveChangesAsync(cancellationToken);

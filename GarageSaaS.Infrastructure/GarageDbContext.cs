@@ -22,6 +22,7 @@ namespace GarageSaaS.Infrastructure
         public DbSet<Mechanic> Mechanics => Set<Mechanic>();
         public DbSet<JobCard> JobCards => Set<JobCard>();
         public DbSet<Invoice> Invoices => Set<Invoice>();
+        public DbSet<Customer> Customers => Set<Customer>();
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
@@ -38,6 +39,9 @@ namespace GarageSaaS.Infrastructure
                 .HasQueryFilter(j => j.GarageId == _tenantProvider.GetTenantGuid());
 
             modelBuilder.Entity<Invoice>()
+                .HasQueryFilter(i => i.GarageId == _tenantProvider.GetTenantGuid());
+            
+            modelBuilder.Entity<Customer>()
                 .HasQueryFilter(i => i.GarageId == _tenantProvider.GetTenantGuid());
         }
     }

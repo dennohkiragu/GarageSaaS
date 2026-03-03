@@ -1,46 +1,33 @@
-using GarageSaaS.Application.Common.Interfaces;
-using GarageSaaS.Domain.Entities;
-using GarageSaaS.Infrastructure;
-using GarageSaaS.Infrastructure.MultiTenancy;
+using GarageSaaS.Application.Mechanics.Commands.CreateMechanic;
+using GarageSaaS.Application.Mechanics.Queries.GetAllMechanics;
+using MediatR;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore;
 
-
-[ApiController]
-[Route("api/[controller]")]
-public class MechanicController : ControllerBase
+namespace GarageSaaS.API.Controllers
 {
-    private readonly GarageDbContext _context;
-    private readonly ITenantProvider _tenantProvider;
-
-    public MechanicController(GarageDbContext context, ITenantProvider tenantProvider)
+    [ApiController]
+    [Route("api/[controller]")]
+    public class MechanicsController : ControllerBase
     {
-        _context = context;
-        _tenantProvider = tenantProvider;
-    }
+        private readonly IMediator _mediator;
 
-    [HttpPost]
-    public async Task<IActionResult> Create(string firstName, string lastName, string nationalId, string phone, DateTime dob)
-    {
-        var garageId = _tenantProvider.GetTenantGuid();
+        public MechanicsController(IMediator mediator)
+        {
+            _mediator = mediator;
+        }
 
-        var mechanic = new Mechanic(firstName, lastName, nationalId, phone, dob, garageId);
+        [HttpPost]
+        public async Task<IActionResult> Create(CreateMechanicCommand command)
+        {
+            var mechanicId = await _mediator.Send(command);
+            return Ok(new { MechanicId = mechanicId });
+        }
 
-        _context.Mechanics.Add(mechanic);
-        await _context.SaveChangesAsync();
-
-        return Ok(mechanic);
-    }
-
-    [HttpGet]
-    public async Task<IActionResult> GetAll()
-    {
-        var garageId = _tenantProvider.GetTenantGuid();
-
-        var mechanics = await _context.Mechanics
-            .Where(x => x.GarageId == garageId)
-            .ToListAsync();
-
-        return Ok(mechanics);
+        [HttpGet]
+        public async Task<IActionResult> GetAll()
+        {
+            var mechanics = await _mediator.Send(new GetAllMechanicsQuery());
+            return Ok(mechanics);
+        }
     }
 }

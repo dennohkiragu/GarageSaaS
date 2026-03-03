@@ -17,7 +17,7 @@ namespace GarageSaaS.API.Controllers
         }
 
         [HttpPost]
-        public async Task<IActionResult> Create([FromBody] CreateGarageCommand command)
+        public async Task<IActionResult> Create([FromBody] CreateGarage command)
         {
             var garageId = await _mediator.Send(command);
             return Ok(new { GarageId = garageId });

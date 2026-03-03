@@ -22,7 +22,7 @@ builder.Services.AddScoped<GarageSaaS.Application.Common.Interfaces.ITenantProvi
     sp.GetRequiredService<GarageSaaS.Infrastructure.MultiTenancy.TenantProvider>());
 
 // Register MediatR
-builder.Services.AddMediatR(cfg => cfg.RegisterServicesFromAssembly(typeof(CreateGarageCommand).Assembly));
+builder.Services.AddMediatR(cfg => cfg.RegisterServicesFromAssembly(typeof(CreateGarage).Assembly));
 builder.Services.AddScoped<IGarageRepository, GarageRepository>();
 
 builder.Services.AddControllers();

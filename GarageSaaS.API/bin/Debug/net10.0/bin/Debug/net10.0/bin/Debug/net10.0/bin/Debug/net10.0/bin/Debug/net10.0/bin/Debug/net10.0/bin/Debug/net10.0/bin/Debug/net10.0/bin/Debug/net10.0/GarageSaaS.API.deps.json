@@ -646,7 +646,8 @@
       "GarageSaaS.Application/1.0.0": {
         "dependencies": {
           "GarageSaaS.Domain": "1.0.0",
-          "MediatR": "14.0.0"
+          "MediatR": "14.0.0",
+          "Microsoft.EntityFrameworkCore": "10.0.3"
         },
         "runtime": {
           "GarageSaaS.Application.dll": {

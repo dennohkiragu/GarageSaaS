@@ -4,16 +4,16 @@ using MediatR;
 
 namespace GarageSaaS.Application.Garages.Commands.CreateGarage
 {
-    public class CreateGarageCommandHandler : IRequestHandler<CreateGarageCommand, Guid>
+    public class CreateGarageHandler : IRequestHandler<CreateGarage, Guid>
     {
         private readonly IGarageRepository _garageRepository;
 
-        public CreateGarageCommandHandler(IGarageRepository garageRepository)
+        public CreateGarageHandler(IGarageRepository garageRepository)
         {
             _garageRepository = garageRepository;
         }
 
-        public async Task<Guid> Handle(CreateGarageCommand request, CancellationToken cancellationToken)
+        public async Task<Guid> Handle(CreateGarage request, CancellationToken cancellationToken)
         {
             var exists = await _garageRepository.SubdomainExistsAsync(request.Subdomain, cancellationToken);
 
